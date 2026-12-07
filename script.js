@@ -1,4 +1,4 @@
-const mint = "5EqpVeCHmAj7WDU896tp7UWRAkA333qnkaMVEN7ozGp3";
+const mint = "9Mgo8Z75s7cAfDtbhJbr2V7ibr3ProxtHVyXjT4n7U3Q";
 
 const copyMintBtn = document.getElementById("copyMint");
 if (copyMintBtn) {
@@ -130,7 +130,7 @@ const swapDirectionButton = document.getElementById("swapDirection");
 
 const TOKEN_CATALOG = [
   {symbol:"SOL", name:"Solana", mint:SOL_MINT, decimals:9, icon:"sol"},
-  {symbol:"DEXF", name:"DEXF", mint, decimals:9, icon:""},
+  {symbol:"DUDU", name:"DuDu", mint, decimals:9, icon:""},
   {symbol:"USDC", name:"USD Coin", mint:"EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v", decimals:6},
   {symbol:"RAY", name:"Raydium", mint:"4k3Dyjzvzp8eMZWUXbBCjEvwSkkk59S5iCNLY3QrkX6R", decimals:6},
   {symbol:"JUP", name:"Jupiter", mint:"JUPyiwrYJFskUPiHa7hkeR8VUtAeFoSYbKedZNsDvCN", decimals:6}
